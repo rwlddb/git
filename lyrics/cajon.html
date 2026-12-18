@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>cajon songs</title>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+<script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+</head>
+<body role="document">
+
+<!-- navbar START --->
+<div id="header">
+<p> navbar loads here</p>
+</div>
+
+
+<!--MAIN BUTTONS-->
+<div class="container-fluid">
+<div class="jumbotron">
+<h1>cajon songs</h1>
+</div>
+</div>
+
+
+
+<div class="accordion" id="accordionExample">
+
+<div class="card"><div class="card-header" id="heading1"><h5 class="mb-0">
+<button class="btn btn-link" type="button" data-toggle="collapse" data-target="#palo" aria-expanded="false" aria-controls="palo">
+palo</button></h5></div>
+<div id="palo" class="collapse" aria-labelledby="heading1" data-parent="#accordionExample"><div class="card-body">
+<a class="btn btn-success" href="palo/palogeneral.html" role="button">palogeneral</a>
+<a class="btn btn-success" href="palo/mamachola.html" role="button">mama chola</a>
+<a class="btn btn-success" href="palo/sieterayo.html" role="button">sieterayo</a>
+<a class="btn btn-success" href="palo/benbesequence.html" role="button">benbesequence</a>
+<a class="btn btn-success" href="palo/lucero.html" role="button">lucero</a>
+
+<a class="btn btn-success" href="palo/sarabanda.html" role="button">sarabanda</a>
+</div></div></div>
+
+<div class="card"><div class="card-header" id="headingTwo"><h5 class="mb-0">
+<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+makuta</button>
+</h5></div>
+<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample"><div class="card-body">
+<a class="btn btn-success" href="palo/makuta.html" role="button">makuta</a>
+</div></div></div>
+
+<div class="card"><div class="card-header" id="headingThree">
+<h5 class="mb-0">
+<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+misa</button></h5></div>
+<div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordionExample"><div class="card-body">
+<a class="btn btn-success" href="palo/misa.html" role="button">misa</a>
+</div></div></div>
+
+</div>
+<!--- accordian end --->
+
+
+<!--- end body conet --->
+
+<script>
+
+/*load the header*/
+$(function(){
+  $("#header").load("../header2.html"); 
+});
+/*end header*/
+</script>
+
+
+
+</body>
+</html>
